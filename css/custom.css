@@ -1,0 +1,70 @@
+/* zhaoyongsha-blog — warm sunrise watercolor light theme */
+
+#page-header {
+  position: relative;
+  background-position: center 42% !important;
+  background-size: cover !important;
+}
+
+#page-header::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, rgba(255, 248, 240, .10) 0%, rgba(255, 243, 234, .34) 100%);
+  pointer-events: none;
+}
+
+#site-title,
+#page-header .site-title {
+  color: #5B362C !important;
+  letter-spacing: .08em;
+  font-weight: 700 !important;
+  text-shadow: 0 2px 16px rgba(255, 250, 245, .95);
+}
+
+#site-subtitle,
+#page-header .site-subtitle {
+  color: #8A5243 !important;
+  letter-spacing: .12em;
+  text-shadow: 0 1px 10px rgba(255, 250, 245, .95);
+}
+
+#site-subtitle::after {
+  content: "|";
+  margin-left: 2px;
+  color: #E8836B;
+  animation: zys-blink 1s step-end infinite;
+}
+
+@keyframes zys-blink {
+  50% { opacity: 0; }
+}
+
+#site-info {
+  position: relative;
+  z-index: 2;
+}
+
+.card-widget,
+.post,
+#aside-content .card-widget {
+  border-radius: 16px !important;
+  box-shadow: 0 8px 28px rgba(190, 128, 108, .10) !important;
+}
+
+.author-info-name {
+  color: #D96F59 !important;
+  letter-spacing: .04em;
+}
+
+.avatar-img img {
+  border: 2px solid rgba(232, 131, 107, .45) !important;
+}
+
+.scroll-down-effects {
+  color: #8A5243 !important;
+}
+
+#footer {
+  letter-spacing: .06em;
+}

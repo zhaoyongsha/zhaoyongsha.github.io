@@ -1,0 +1,287 @@
+<!DOCTYPE html><html lang="zh-CN" data-theme="light"><head><meta charset="UTF-8"><meta http-equiv="X-UA-Compatible" content="IE=edge"><meta name="viewport" content="width=device-width, initial-scale=1.0,viewport-fit=cover"><title>赵永莎的博客 - 向阳而生，在光影与数据里慢慢记录</title><meta name="author" content="赵永莎"><meta name="copyright" content="赵永莎"><meta name="format-detection" content="telephone=no"><meta name="theme-color" content="#FFF9F4"><meta name="description" content="赵永莎的 Hexo 博客，记录电影观后感与上海餐饮数据分析">
+<meta property="og:type" content="website">
+<meta property="og:title" content="赵永莎的博客">
+<meta property="og:url" content="https://zhaoyongsha.github.io/index.html">
+<meta property="og:site_name" content="赵永莎的博客">
+<meta property="og:description" content="赵永莎的 Hexo 博客，记录电影观后感与上海餐饮数据分析">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:image" content="https://zhaoyongsha.github.io/images/zhaoyongsha-avatar.jpg">
+<meta property="article:author" content="赵永莎">
+<meta property="article:tag" content="观后感,电影,大学生创业,上海餐饮,Butterfly">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:image" content="https://zhaoyongsha.github.io/images/zhaoyongsha-avatar.jpg"><script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "赵永莎的博客",
+  "alternateName": [
+    "向阳而生，在光影与数据里慢慢记录",
+    "zhaoyongsha.github.io"
+  ],
+  "url": "https://zhaoyongsha.github.io/"
+}</script><link rel="shortcut icon" href="/img/favicon.png"><link rel="canonical" href="https://zhaoyongsha.github.io/index.html"><link rel="preconnect" href="//cdn.jsdelivr.net"/><link rel="preconnect" href="//busuanzi.ibruce.info"/><link rel="stylesheet" href="/css/index.css?v=5.7.3"><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@7.3.1/css/all.min.css"><script>
+    (() => {
+      
+    const saveToLocal = {
+      set: (key, value, ttl) => {
+        try {
+          const data = { value }
+
+          if (ttl != null) {
+            data.expiry = Date.now() + ttl * 86400000
+          }
+
+          localStorage.setItem(key, JSON.stringify(data))
+        } catch (e) {
+          console.error(e)
+        }
+      },
+      get: key => {
+        const itemStr = localStorage.getItem(key)
+        if (!itemStr) return
+
+        try {
+          const data = JSON.parse(itemStr)
+
+          if (data.expiry && Date.now() > data.expiry) {
+            localStorage.removeItem(key)
+            return
+          }
+
+          return data.value
+        } catch {
+          localStorage.removeItem(key)
+        }
+      }
+    }
+
+    const scriptCache = new Map()
+    const cssCache = new Map()
+    window.btf = {
+      saveToLocal,
+      getScript: (url, attr = {}) => {
+        if (scriptCache.has(url)) {
+          return scriptCache.get(url)
+        }
+
+        const promise = new Promise((resolve, reject) => {
+          const script = document.createElement('script')
+
+          script.src = url
+          script.async = true
+
+          for (const key in attr) {
+            script.setAttribute(key, attr[key])
+          }
+
+          script.onload = resolve
+          script.onerror = reject
+
+          document.head.appendChild(script)
+        })
+
+        scriptCache.set(url, promise)
+
+        return promise
+      },
+      getCSS: (url, id) => {
+        if (cssCache.has(url)) {
+          return cssCache.get(url)
+        }
+
+        const promise = new Promise((resolve, reject) => {
+          const link = document.createElement('link')
+
+          link.rel = 'stylesheet'
+          link.href = url
+
+          if (id) {
+            link.id = id
+          }
+
+          link.onload = resolve
+          link.onerror = reject
+
+          document.head.appendChild(link)
+        })
+
+        cssCache.set(url, promise)
+
+        return promise
+      },
+      addGlobalFn: (key, fn, name = false, parent = window) => {
+        if (!false && key.startsWith('pjax')) return
+        const globalFn = parent.globalFn || {}
+        globalFn[key] = globalFn[key] || {}
+        globalFn[key][name || Object.keys(globalFn[key]).length] = fn
+        parent.globalFn = globalFn
+      }
+    }
+  
+      
+      const metaThemeColor = document.querySelector('meta[name="theme-color"]')
+      const activateDarkMode = () => {
+        document.documentElement.dataset.theme = 'dark'
+        if (metaThemeColor !== null) {
+          metaThemeColor.setAttribute('content', '#3A2B26')
+        }
+      }
+      const activateLightMode = () => {
+        document.documentElement.dataset.theme = 'light'
+        if (metaThemeColor !== null) {
+          metaThemeColor.setAttribute('content', '#FFF9F4')
+        }
+      }
+
+      btf.activateDarkMode = activateDarkMode
+      btf.activateLightMode = activateLightMode
+
+      const theme = saveToLocal.get('theme')
+    
+          theme === 'dark' ? activateDarkMode() : theme === 'light' ? activateLightMode() : null
+        
+      
+      const asideStatus = saveToLocal.get('aside-status')
+      if (asideStatus !== undefined) {
+        document.documentElement.classList.toggle('hide-aside', asideStatus === 'hide')
+      }
+    
+      
+    const detectApple = () => {
+      if (/iPad|iPhone|iPod|Macintosh/.test(navigator.userAgent)) {
+        document.documentElement.classList.add('apple')
+      }
+    }
+    detectApple()
+  
+    })()
+  </script><script>const GLOBAL_CONFIG = {
+  root: '/',
+  algolia: undefined,
+  localSearch: undefined,
+  translate: undefined,
+  highlight: {"plugin":"highlight.js","highlightCopy":true,"highlightLang":true,"highlightHeightLimit":false,"highlightFullpage":false,"highlightMacStyle":false},
+  copy: {
+    success: '复制成功',
+    error: '复制失败',
+    noSupport: '浏览器不支持'
+  },
+  relativeDate: {
+    homepage: false,
+    post: false
+  },
+  runtime: '',
+  dateSuffix: {
+    just: '刚刚',
+    min: '分钟前',
+    hour: '小时前',
+    day: '天前',
+    month: '个月前'
+  },
+  copyright: undefined,
+  lightbox: 'null',
+  Snackbar: undefined,
+  infinitegrid: {
+    js: 'https://cdn.jsdelivr.net/npm/@egjs/infinitegrid@4.13.1/dist/infinitegrid.min.js',
+    buttonText: '加载更多',
+    errorText: '画廊加载失败'
+  },
+  isPhotoFigcaption: false,
+  islazyloadPlugin: false,
+  isAnchor: false,
+  percent: {
+    toc: true,
+    rightside: false,
+  },
+  autoDarkmode: false
+}</script><script id="config-diff">var GLOBAL_CONFIG_SITE = {
+  title: '赵永莎的博客',
+  isHighlightShrink: false,
+  isToc: false,
+  pageType: 'home'
+}</script><link rel="stylesheet" href="/css/custom.css"><link rel="stylesheet" href="/css/restaurant-board.css"><meta name="generator" content="Hexo 7.3.0"></head><body><div id="sidebar"><div id="menu-mask"></div><div id="sidebar-menus"><div class="avatar-img text-center"><img src="/images/zhaoyongsha-avatar.jpg" onerror="this.onerror=null;this.src='/img/friend_404.gif'" alt="avatar"/></div><div class="site-data text-center"><a href="/archives/"><div class="headline">文章</div><div class="length-num">4</div></a><a href="/tags/"><div class="headline">标签</div><div class="length-num">10</div></a><a href="/categories/"><div class="headline">分类</div><div class="length-num">2</div></a></div><div class="menus_items"><div class="menus_item"><a class="site-page" href="/"><i class="fa-fw fas fa-home"></i><span> 首页</span></a></div><div class="menus_item"><a class="site-page" href="/archives/"><i class="fa-fw fas fa-archive"></i><span> 归档</span></a></div><div class="menus_item"><a class="site-page" href="/categories/"><i class="fa-fw fas fa-folder-open"></i><span> 分类</span></a></div><div class="menus_item"><a class="site-page" href="/tags/"><i class="fa-fw fas fa-tags"></i><span> 标签</span></a></div><div class="menus_item"><a class="site-page" href="/about/"><i class="fa-fw fas fa-user"></i><span> 关于</span></a></div></div></div></div><div class="page" id="body-wrap"><header class="full_page" id="page-header" style="background-image: url(/images/zhaoyongsha-cover.jpg);"><nav id="nav"><span id="blog-info"><a class="nav-site-title" href="/"><span class="site-name">赵永莎的博客</span></a></span><div id="menus"><div class="menus_items"><div class="menus_item"><a class="site-page" href="/"><i class="fa-fw fas fa-home"></i><span> 首页</span></a></div><div class="menus_item"><a class="site-page" href="/archives/"><i class="fa-fw fas fa-archive"></i><span> 归档</span></a></div><div class="menus_item"><a class="site-page" href="/categories/"><i class="fa-fw fas fa-folder-open"></i><span> 分类</span></a></div><div class="menus_item"><a class="site-page" href="/tags/"><i class="fa-fw fas fa-tags"></i><span> 标签</span></a></div><div class="menus_item"><a class="site-page" href="/about/"><i class="fa-fw fas fa-user"></i><span> 关于</span></a></div></div><div id="toggle-menu"><span class="site-page"><i class="fas fa-bars fa-fw"></i></span></div></div></nav><div id="site-info"><h1 id="site-title">赵永莎的博客</h1><div id="site-subtitle"><span id="subtitle"></span></div></div><div id="scroll-down"><i class="fas fa-angle-down scroll-down-effects"></i></div></header><main class="layout" id="content-inner"><div class="recent-posts nc" id="recent-posts"><div class="recent-post-items"><div class="recent-post-item"><div class="post_cover left"><a href="/python-data-cleaning/" title="Python 数据清洗实践记录"><img class="post-bg" src="/images/zhaoyongsha-cover.jpg" onerror="this.onerror=null;this.src='/img/404.jpg'" alt="Python 数据清洗实践记录"></a></div><div class="recent-post-info"><a class="article-title" href="/python-data-cleaning/" title="Python 数据清洗实践记录">Python 数据清洗实践记录</a><div class="article-meta-wrap"><span class="post-meta-date"><i class="far fa-calendar-alt"></i><span class="article-meta-label">发表于</span><time datetime="2026-12-23T14:26:00.000Z" title="发表于 2026-12-23 22:26:00">2026-12-23</time></span><span class="article-meta"><span class="article-meta-separator">|</span><i class="fas fa-inbox"></i><a class="article-meta__categories" href="/categories/%E6%95%B0%E6%8D%AE%E8%A7%82%E5%AF%9F/">数据观察</a></span></div><div class="content">从 96,399 行到 64,028 行——上海餐饮数据清洗实践记录本次劳动教育课程的数据任务，是用 Python 对原始《上海餐饮数据.csv》做清洗，得到可分析的《上海餐饮_清洗后.xlsx》，并把结果展示在博客里。下面记录完整思路与每一步的精确行数变化。 一、原始数据概况原始数据共 96,399 行、11 列：类别、行政区、点评数、口味、环境、服务、人均消费、城市、Lng、Lat、评级。 其中 城市 列全为上海（对建模无区分度），评级 列全为空，属于可删除的冗余列。 二、六步清洗流程   步骤 操作 处理后行数    0 读取原始数据 96,399   1 删除全空列与常量列 城市 96,399（保留 9 列）   2 drop_duplicates() 去除完全重复行 77,685   3 drop_duplicates(subset=[&#39;类别&#39;,&#39;行政区&#39;,&#39;Lng&#39;,&#39;Lat&#39;]) 按位置去重 64,154   4 dropna(subset=[&#39;类别&#39;,&#39;行政区&#39;]) 去...</div></div></div><div class="recent-post-item"><div class="post_cover right"><a href="/leye-china-s2/" title="《乐业中国·第二季》观影记录"><img class="post-bg" src="/images/zhaoyongsha-cover.jpg" onerror="this.onerror=null;this.src='/img/404.jpg'" alt="《乐业中国·第二季》观影记录"></a></div><div class="recent-post-info"><a class="article-title" href="/leye-china-s2/" title="《乐业中国·第二季》观影记录">《乐业中国·第二季》观影记录</a><div class="article-meta-wrap"><span class="post-meta-date"><i class="far fa-calendar-alt"></i><span class="article-meta-label">发表于</span><time datetime="2026-12-23T14:24:00.000Z" title="发表于 2026-12-23 22:24:00">2026-12-23</time></span><span class="article-meta"><span class="article-meta-separator">|</span><i class="fas fa-inbox"></i><a class="article-meta__categories" href="/categories/%E8%A7%82%E5%BD%B1%E9%9A%8F%E7%AC%94/">观影随笔</a></span></div><div class="content">在普通人的手感里看见劳动——《乐业中国·第二季》观影记录劳动教育课程推荐了纪录片《乐业中国·第二季》。和剧情片不同，它不靠戏剧冲突推动，而是把镜头安安静静地对准一个个正在干活的人：打磨零件的师傅、守着摊子的店主、往返在城市里的骑手、把一门手艺慢慢磨精的年轻人。 一、镜头里的「乐业」最打动我的是他们对细节的在意。一个人反复校准同一道工序、为了几毫米的误差重新来过、收工后把工具一件件摆整齐——这些动作里没有豪言壮语，却有很结实的自豪感。 纪录片让我重新理解了「乐业」两个字：它不是把工作想象得轻松，而是在重复和费力之中，仍能找到「这件事我做得比昨天好一点」的踏实。 二、劳动没有高低，只有是否认真片中的岗位大多平凡，却都连着真实的生活：有人靠它养家，有人靠它把一门技术传下去，也有人在其中重新找到自己的节奏。镜头没有刻意拔高谁，也没有把谁拍成苦情主角，只是让人看见——每一份被认真对待的劳动，都值得被尊重。 这和我们在课堂上讨论的劳动观是一致的：劳动不只是完成任务，更是与世界建立连接的方式。 三、给自己的一点改变看完之后，我给自己定了三个很小的要求：  自己经手的事，尽量一次性做到位，不把返...</div></div></div><div class="recent-post-item"><div class="post_cover left"><a href="/startup-film/" title="大学生创业电影观后感"><img class="post-bg" src="/images/zhaoyongsha-cover.jpg" onerror="this.onerror=null;this.src='/img/404.jpg'" alt="大学生创业电影观后感"></a></div><div class="recent-post-info"><a class="article-title" href="/startup-film/" title="大学生创业电影观后感">大学生创业电影观后感</a><div class="article-meta-wrap"><span class="post-meta-date"><i class="far fa-calendar-alt"></i><span class="article-meta-label">发表于</span><time datetime="2026-12-23T14:22:00.000Z" title="发表于 2026-12-23 22:22:00">2026-12-23</time></span><span class="article-meta"><span class="article-meta-separator">|</span><i class="fas fa-inbox"></i><a class="article-meta__categories" href="/categories/%E8%A7%82%E5%BD%B1%E9%9A%8F%E7%AC%94/">观影随笔</a></span></div><div class="content">从「想改变世界」到「把一件事做扎实」——大学生创业电影观后感谈到大学生创业题材，《中国合伙人》是我最先想到的片子。三个性格、出身和志向都不一样的年轻人，从一间简陋的教室起步，一路把「新梦想」做成了一家有影响力的机构。它写的是创业，其实更像一封关于青春、友情和选择的信。 一、理想很亮，落地很重成东青从作弊被处分、四处碰壁，到站上讲台，靠的不是天生会讲课，而是一遍遍把课备熟、把学生提出的问题一条条记下来。孟晓骏带着更开阔的视野回来，却也要面对理想与现实之间的落差；王阳在最热闹的时候选择退后一步，去守自己想要的生活。 这让我意识到：创业电影里最动人的部分，往往不是融资或上市，而是那些没人鼓掌的日夜——反复打磨一份讲义、跑通一个流程、在一次次被拒绝后第二天照常开门。 二、合伙的本质是互补，不是相似三个人能走下去，是因为彼此补位：有人扛住执行，有人看见方向，有人维系温度。争论几乎贯穿始终，但关键时刻仍愿意把后背交给对方。 对照我们平时的小组作业和课程项目，其实道理一样。一个团队不需要人人都一样强，需要的是有人愿意把琐碎的事做完，也有人敢在路口提出不同意见。劳动教育课让我更清楚地看到：分工本...</div></div></div><div class="recent-post-item"><div class="post_cover right"><a href="/miracle-boy/" title="《奇迹·笨小孩》观后感"><img class="post-bg" src="/images/zhaoyongsha-cover.jpg" onerror="this.onerror=null;this.src='/img/404.jpg'" alt="《奇迹·笨小孩》观后感"></a></div><div class="recent-post-info"><a class="article-title" href="/miracle-boy/" title="《奇迹·笨小孩》观后感">《奇迹·笨小孩》观后感</a><div class="article-meta-wrap"><span class="post-meta-date"><i class="far fa-calendar-alt"></i><span class="article-meta-label">发表于</span><time datetime="2026-12-23T14:20:00.000Z" title="发表于 2026-12-23 22:20:00">2026-12-23</time></span><span class="article-meta"><span class="article-meta-separator">|</span><i class="fas fa-inbox"></i><a class="article-meta__categories" href="/categories/%E8%A7%82%E5%BD%B1%E9%9A%8F%E7%AC%94/">观影随笔</a></span></div><div class="content">把「不可能」拆成一步一步——《奇迹·笨小孩》观后感这个学期看《奇迹·笨小孩》，最打动我的不是逆袭的爽感，而是那种被生活推着走、却仍不肯松手的认真。 一、故事从一个很沉的现实开始景浩带着妹妹景彤在深圳打工，妹妹的心脏手术需要一大笔钱，时间又很紧。他没有等待谁来拯救，而是从拆机厂里一批积压的旧手机里看到了机会：把零件拆检、翻新、重新组织成一条能交付的链条。 看得出来，电影没有把创业拍成「灵光一现」。第一单检测就被退回、厂房租金压得喘不过气、工人散了又重新聚拢……每一次推进都带着具体的代价。正是这些不漂亮的细节，让后面的成功显得可信。 二、「笨」是一种不肯取巧的踏实片名里的「笨小孩」，我更愿意理解成一种笨办法：不投机、不喊口号，把每一颗螺丝拧到位。 景浩的团队里有听力障碍的焊工、带着孩子打工的单亲妈妈、经验老到的老师傅老梁、还有想重新开始的年轻人。他们都不是简历上最光鲜的人，却在一间小小的厂房里彼此托底。老梁那句「有活儿干，心里就踏实」，让我第一次认真想到：劳动本身给人的，不只是报酬，还有被需要的尊严。 三、给大学生创业的几点提醒结合劳动教育课程里关于劳动与创造的讨论，这部电影给我三点...</div></div></div></div></div><div class="aside-content" id="aside-content"><div class="card-widget card-info text-center"><div class="avatar-img"><img src="/images/zhaoyongsha-avatar.jpg" onerror="this.onerror=null;this.src='/img/friend_404.gif'" alt="avatar"/></div><div class="author-info-name">赵永莎</div><div class="author-info-description">赵永莎的 Hexo 博客，记录电影观后感与上海餐饮数据分析</div><div class="site-data"><a href="/archives/"><div class="headline">文章</div><div class="length-num">4</div></a><a href="/tags/"><div class="headline">标签</div><div class="length-num">10</div></a><a href="/categories/"><div class="headline">分类</div><div class="length-num">2</div></a></div><a id="card-info-btn" target="_blank" rel="noopener" href="https://github.com/xxxxxx"><i class="fab fa-github"></i><span>Follow Me</span></a></div><div class="card-widget card-announcement"><div class="item-headline"><i class="fas fa-bullhorn fa-shake"></i><span>公告</span></div><div class="announcement_content">This is my Blog</div></div><div class="sticky_layout"><div class="card-widget card-recent-post"><div class="item-headline"><i class="fas fa-history"></i><span>最新文章</span></div><div class="aside-list"><div class="aside-list-item"><a class="thumbnail" href="/python-data-cleaning/" title="Python 数据清洗实践记录"><img src="/images/zhaoyongsha-cover.jpg" onerror="this.onerror=null;this.src='/img/404.jpg'" alt="Python 数据清洗实践记录"/></a><div class="content"><a class="title" href="/python-data-cleaning/" title="Python 数据清洗实践记录">Python 数据清洗实践记录</a><time datetime="2026-12-23T14:26:00.000Z" title="发表于 2026-12-23 22:26:00">2026-12-23</time></div></div><div class="aside-list-item"><a class="thumbnail" href="/leye-china-s2/" title="《乐业中国·第二季》观影记录"><img src="/images/zhaoyongsha-cover.jpg" onerror="this.onerror=null;this.src='/img/404.jpg'" alt="《乐业中国·第二季》观影记录"/></a><div class="content"><a class="title" href="/leye-china-s2/" title="《乐业中国·第二季》观影记录">《乐业中国·第二季》观影记录</a><time datetime="2026-12-23T14:24:00.000Z" title="发表于 2026-12-23 22:24:00">2026-12-23</time></div></div><div class="aside-list-item"><a class="thumbnail" href="/startup-film/" title="大学生创业电影观后感"><img src="/images/zhaoyongsha-cover.jpg" onerror="this.onerror=null;this.src='/img/404.jpg'" alt="大学生创业电影观后感"/></a><div class="content"><a class="title" href="/startup-film/" title="大学生创业电影观后感">大学生创业电影观后感</a><time datetime="2026-12-23T14:22:00.000Z" title="发表于 2026-12-23 22:22:00">2026-12-23</time></div></div><div class="aside-list-item"><a class="thumbnail" href="/miracle-boy/" title="《奇迹·笨小孩》观后感"><img src="/images/zhaoyongsha-cover.jpg" onerror="this.onerror=null;this.src='/img/404.jpg'" alt="《奇迹·笨小孩》观后感"/></a><div class="content"><a class="title" href="/miracle-boy/" title="《奇迹·笨小孩》观后感">《奇迹·笨小孩》观后感</a><time datetime="2026-12-23T14:20:00.000Z" title="发表于 2026-12-23 22:20:00">2026-12-23</time></div></div></div></div><div class="card-widget card-categories"><div class="item-headline"><i class="fas fa-folder-open"></i><span>分类</span></div>
+          <ul class="card-category-list" id="aside-cat-list">
+            <li class="card-category-list-item "><a class="card-category-list-link" href="/categories/%E6%95%B0%E6%8D%AE%E8%A7%82%E5%AF%9F/"><span class="card-category-list-name">数据观察</span><span class="card-category-list-count">1</span></a></li><li class="card-category-list-item "><a class="card-category-list-link" href="/categories/%E8%A7%82%E5%BD%B1%E9%9A%8F%E7%AC%94/"><span class="card-category-list-name">观影随笔</span><span class="card-category-list-count">3</span></a></li>
+          </ul></div><div class="card-widget card-tags"><div class="item-headline"><i class="fas fa-tags"></i><span>标签</span></div><div class="card-tag-cloud"><a href="/tags/%E4%B9%90%E4%B8%9A%E4%B8%AD%E5%9B%BD/" style="font-size: 1.1em; color: #999">乐业中国</a> <a href="/tags/%E5%88%9B%E4%B8%9A/" style="font-size: 1.1em; color: #999">创业</a> <a href="/tags/%E4%B8%8A%E6%B5%B7%E9%A4%90%E9%A5%AE/" style="font-size: 1.1em; color: #999">上海餐饮</a> <a href="/tags/%E5%A5%87%E8%BF%B9%E7%AC%A8%E5%B0%8F%E5%AD%A9/" style="font-size: 1.1em; color: #999">奇迹笨小孩</a> <a href="/tags/Python/" style="font-size: 1.1em; color: #999">Python</a> <a href="/tags/%E6%95%B0%E6%8D%AE%E6%B8%85%E6%B4%97/" style="font-size: 1.1em; color: #999">数据清洗</a> <a href="/tags/%E8%81%8C%E4%B8%9A%E5%B0%8A%E4%B8%A5/" style="font-size: 1.1em; color: #999">职业尊严</a> <a href="/tags/%E4%B8%AD%E5%9B%BD%E5%90%88%E4%BC%99%E4%BA%BA/" style="font-size: 1.1em; color: #999">中国合伙人</a> <a href="/tags/%E5%8A%B3%E5%8A%A8%E6%95%99%E8%82%B2/" style="font-size: 1.5em; color: #99a9bf">劳动教育</a> <a href="/tags/%E5%A4%A7%E5%AD%A6%E7%94%9F%E5%88%9B%E4%B8%9A/" style="font-size: 1.1em; color: #999">大学生创业</a></div></div><div class="card-widget card-archives">
+    <div class="item-headline"><i class="fas fa-archive"></i><span>归档</span></div>
+  
+    <ul class="card-archive-list">
+      
+        <li class="card-archive-list-item">
+          <a class="card-archive-list-link" href="/archives/2026/12/">
+            <span class="card-archive-list-date">
+              十二月 2026
+            </span>
+            <span class="card-archive-list-count">4</span>
+          </a>
+        </li>
+      
+    </ul>
+  </div><div class="card-widget card-webinfo"><div class="item-headline"><i class="fas fa-chart-line"></i><span>网站信息</span></div><div class="webinfo"><div class="webinfo-item"><div class="item-name">文章数目 :</div><div class="item-count">4</div></div><div class="webinfo-item"><div class="item-name">本站访客数 :</div><div class="item-count" id="busuanzi_value_site_uv"><i class="fa-solid fa-spinner fa-spin"></i></div></div><div class="webinfo-item"><div class="item-name">本站总浏览量 :</div><div class="item-count" id="busuanzi_value_site_pv"><i class="fa-solid fa-spinner fa-spin"></i></div></div><div class="webinfo-item"><div class="item-name">最后更新时间 :</div><div class="item-count" id="last-push-date" data-lastPushDate="2026-12-23T14:18:18.996Z"><i class="fa-solid fa-spinner fa-spin"></i></div></div></div></div></div></div></main><footer id="footer"><div class="footer-other"><div class="footer-copyright"><span class="copyright">&copy;&nbsp;2025 - 2026 By 赵永莎</span><span class="framework-info"><span>框架 </span><a target="_blank" rel="noopener" href="https://hexo.io">Hexo 7.3.0</a><span class="footer-separator">|</span><span>主题 </span><a target="_blank" rel="noopener" href="https://github.com/jerryc127/hexo-theme-butterfly">Butterfly 5.7.3</a></span></div></div></footer></div><div id="rightside"><div id="rightside-config-hide"><button id="darkmode" type="button" title="日间和夜间模式切换"><i class="fas fa-adjust"></i></button><button id="hide-aside-btn" type="button" title="单栏和双栏切换"><i class="fas fa-arrows-alt-h"></i></button></div><div id="rightside-config-show"><button id="rightside-config" type="button" title="设置"><i class="fas fa-cog fa-spin"></i></button><button id="go-up" type="button" title="回到顶部"><span class="scroll-percent"></span><i class="fas fa-arrow-up"></i></button></div></div><div><script src="/js/utils.js?v=5.7.3"></script><script src="/js/main.js?v=5.7.3"></script><div class="js-pjax"><script>window.typedJSFn = {
+  _seq: 0,
+  init: str => {
+    window.typed = new Typed('#subtitle', Object.assign({
+      strings: str,
+      startDelay: 300,
+      typeSpeed: 150,
+      loop: true,
+      backSpeed: 50,
+    }, null))
+  },
+  run: subtitleType => {
+    const seq = ++window.typedJSFn._seq
+    const invoke = () => {
+      if (seq === window.typedJSFn._seq) subtitleType()
+    }
+
+    if (false) {
+      if (typeof Typed === 'function') invoke()
+      else btf.getScript('https://cdn.jsdelivr.net/npm/typed.js@3.0.0/dist/typed.umd.min.js').then(invoke)
+    } else {
+      invoke()
+    }
+  },
+  fetchSubtitle: (fetcher, parser) => {
+    const seq = window.typedJSFn._seq
+    Promise.resolve()
+      .then(fetcher)
+      .then(parser)
+      .then(({ content, extra = [] }) => {
+        if (seq !== window.typedJSFn._seq) return
+        typedJSFn.processSubtitle(content, extra)
+      })
+      .catch(err => {
+        if (seq !== window.typedJSFn._seq) return
+        console.error('Failed to get the subtitle API:', err)
+        typedJSFn.processSubtitle(["向阳而生，在光影与数据里慢慢记录","认真看一部电影，认真读懂一组数据"])
+      })
+  },
+  processSubtitle: (content, extraContents = []) => {
+    if (false) {
+      const sub = ["向阳而生，在光影与数据里慢慢记录","认真看一部电影，认真读懂一组数据"].slice()
+
+      if (extraContents.length > 0) {
+        sub.unshift(...extraContents)
+      }
+
+      if (typeof content === 'string') {
+        sub.unshift(content)
+      } else if (Array.isArray(content)) {
+        sub.unshift(...content)
+      }
+
+      sub.length > 0 && typedJSFn.init(sub)
+    } else {
+      document.getElementById('subtitle').textContent = typeof content === 'string' ? content :
+        (Array.isArray(content) && content.length > 0 ? content[0] : '')
+    }
+  }
+}
+btf.addGlobalFn('pjaxSendOnce', () => {
+  window.typedJSFn._seq++
+  typed && typed.destroy()
+  window.typed = null
+}, 'typedDestroy')
+</script><script>function subtitleType () {
+  typedJSFn.processSubtitle(["向阳而生，在光影与数据里慢慢记录","认真看一部电影，认真读懂一组数据"])
+}
+typedJSFn.run(subtitleType)</script></div><script src="/js/restaurant-board.js"></script><script async data-pjax src="//busuanzi.ibruce.info/busuanzi/2.3/busuanzi.pure.mini.js"></script></div></body></html>
